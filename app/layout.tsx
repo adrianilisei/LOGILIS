@@ -33,6 +33,7 @@ export default function RootLayout({
       >
         {children}
         <Analytics />
+        <script src="https://widget.termene.ro/verified-badge/24F0c3vPU1MbbPFmwK33IdU6ZjBxzcHl90Pe9Fc-KC8.js" async></script>
       </body>
     </html>
   );
